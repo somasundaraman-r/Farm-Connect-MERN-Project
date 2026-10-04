@@ -1,0 +1,111 @@
+React i18n Setup Documentation:
+
+1. i18n.js initializes i18next for internationalization.
+2. It imports i18next and initReactI18next from react-i18next.
+3. Translation files are imported from the locales folder.
+4. Resources object maps language codes to translation content.
+5. Languages like English (en) and Hindi (hi) are supported.
+6. i18next is configured using the init method.
+7. Default language is set using lng property.
+8. fallbackLng ensures a fallback if translation is missing.
+9. escapeValue is set to false to allow HTML in translations.
+10. The file is exported for use in the app.
+
+11. LanguageSwitcher.js provides a UI to switch languages.
+12. It uses the useTranslation hook to access i18n instance.
+13. A dropdown is rendered with language options.
+14. On change, i18n.changeLanguage is called.
+15. This updates the language across the app.
+16. It supports any number of languages.
+17. Language codes must match those in i18n.js.
+18. Component can be styled for better UX.
+19. Accessibility labels should be added for screen readers.
+20. LanguageSwitcher should be placed prominently.
+
+21. App.js is the main component of the React app.
+22. It imports useTranslation to access translation function.
+23. The t function is used to fetch translated strings.
+24. Keys like 'welcome' and 'description' are used.
+25. LanguageSwitcher is included for user interaction.
+26. Translations are rendered in JSX.
+27. App.js should be wrapped in a layout component.
+28. Translations should be used for all user-facing text.
+29. Avoid hardcoding strings in JSX.
+30. Use semantic HTML for better accessibility.
+
+31. index.js is the entry point of the React app.
+32. It imports React and ReactDOM.
+33. App component is rendered into the root DOM node.
+34. i18n.js is imported to initialize translations.
+35. This ensures translations are available globally.
+36. index.js should be minimal and clean.
+37. React.StrictMode can be used for debugging.
+38. Ensure root element exists in public/index.html.
+39. Use ReactDOM.createRoot for React 18+.
+40. Avoid placing logic in index.js.
+
+41. locales/en/translation.json contains English translations.
+42. It includes key-value pairs like "welcome": "Welcome".
+43. Keys should be descriptive and consistent.
+44. Avoid long sentences in keys.
+45. Use camelCase for key names.
+46. translation.json should be UTF-8 encoded.
+47. Keep translations short and clear.
+48. Use placeholders for dynamic content.
+49. Example: "greeting": "Hello, {{name}}!"
+50. Placeholders are replaced using interpolation.
+
+51. locales/hi/translation.json contains Hindi translations.
+52. Keys must match those in English file.
+53. Values are translated equivalents.
+54. Example: "welcome": "स्वागत है"
+55. Use native script for each language.
+56. Avoid transliteration.
+57. Validate translations with native speakers.
+58. Store files in locales/<lang>/translation.json.
+59. Add folders for other languages like ta, te, kn.
+60. Maintain consistency across all files.
+
+61. Best practices:
+62. Keep translation keys consistent.
+63. Avoid duplicate keys.
+64. Use namespaces for large projects.
+65. Example: common.json, homepage.json.
+66. Use i18next-scanner for key extraction.
+67. Enable language detection with i18next-browser-languagedetector.
+68. Cache language preference in localStorage.
+69. Provide fallback UI for missing translations.
+70. Log missing keys during development.
+
+71. Scalability:
+72. Add new languages by creating new folders.
+73. Update resources object in i18n.js.
+74. Use dynamic imports for performance.
+75. Split translations by feature or module.
+76. Use translation management tools.
+77. Example: Phrase, Lokalise.
+78. Automate translation updates.
+79. Validate translations before deployment.
+80. Use CI/CD for translation integration.
+
+81. Accessibility:
+82. Ensure translated content is readable.
+83. Use proper font support for Indian scripts.
+84. Test with screen readers.
+85. Provide language labels.
+86. Avoid mixing languages in UI.
+87. Respect user language preferences.
+88. Use lang attribute in HTML.
+89. Example: <html lang="hi">
+90. Ensure contrast and readability.
+
+91. Debugging:
+92. Use console.log(i18n.language) to check current language.
+93. Check translation keys with t('key').
+94. Use fallbackLng to avoid blank text.
+95. Validate JSON syntax.
+96. Use browser dev tools to inspect i18n.
+97. Log missing keys with saveMissing: true.
+98. Enable debug mode in i18n.js.
+99. Test switching languages manually.
+100. Document translation process for contributors.

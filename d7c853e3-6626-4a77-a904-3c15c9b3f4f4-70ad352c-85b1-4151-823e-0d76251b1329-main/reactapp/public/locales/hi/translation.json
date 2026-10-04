@@ -1,0 +1,15 @@
+{
+    "feedName": "चारे का नाम",
+    "type": "प्रकार",
+    "description": "विवरण",
+    "unit": "इकाई",
+    "pricePerUnit": "प्रति इकाई मूल्य",
+    "addFeed": "चारा जोड़ें",
+    "updateFeed": "चारा अपडेट करें",
+    "updateHeading": "चारा अपडेट पृष्ठ",
+    "back": "वापस",
+    "language": "भाषा",
+    "isRequired": "अनिवार्य है",
+    "mustBeNumber": "संख्या होनी चाहिए",
+    "mustBePositive": "सकारात्मक संख्या होनी चाहिए"
+}

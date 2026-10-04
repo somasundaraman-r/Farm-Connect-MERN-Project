@@ -1,0 +1,175 @@
+.add-feed-container {
+ 
+    max-width: 400px;
+ 
+    margin: 50px auto;
+ 
+    padding: 30px;
+ 
+    border: 1px solid #ddd;
+ 
+    border-radius: 8px;
+ 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+ 
+    background-color: #fff;
+ 
+    position: relative;
+ 
+  }
+   
+  .add-feed-container h2 {
+ 
+    text-align: center;
+ 
+    margin-bottom: 25px;
+ 
+    color: #333;
+ 
+    font-size: 24px;
+ 
+  }
+   
+  .add-feed-container form div {
+ 
+    margin-bottom: 20px;
+ 
+    position: relative; 
+ 
+  }
+   
+  .add-feed-container label {
+ 
+    display: block; 
+ 
+    margin-bottom: 8px; 
+ 
+    font-weight: bold;
+ 
+    color: #555;
+ 
+    font-size: 15px; 
+ 
+  }
+   
+ 
+  .add-feed-container label.required::after {
+ 
+    content: ' *';
+ 
+    color: red;
+ 
+    margin-left: 4px;
+ 
+  }
+   
+  .add-feed-container input {
+ 
+    width: calc(100% - 20px); 
+ 
+    padding: 12px 10px;
+ 
+    border: 1px solid #ccc;
+ 
+    border-radius: 4px;
+ 
+    font-size: 16px;
+ 
+    transition: border-color 0.3s ease;
+ 
+  }
+
+  .add-feed-container textarea {
+    width: calc(100% - 20px);
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s 
+ease;
+  }
+   
+  .add-feed-container input:focus {
+ 
+    border-color: #007bff;
+ 
+    outline: none;
+ 
+  }
+   
+  .add-feed-container span { 
+ 
+    font-size: 14px;
+ 
+    margin-top: 5px;
+ 
+    display: block;
+ 
+    color: red; 
+ 
+  }
+   
+  .add-feed-container button[type="submit"] {
+ 
+    width: 100%;
+ 
+    padding: 12px;
+ 
+    background-color: #28a745; 
+ 
+    color: white;
+ 
+    border: none;
+ 
+    border-radius: 4px;
+ 
+    font-size: 18px;
+ 
+    cursor: pointer;
+ 
+    transition: background-color 0.3s ease;
+    align-self: center;
+ 
+  }
+   
+  .add-feed-container button[type="submit"]:hover {
+ 
+    background-color: #218838;
+ 
+  }
+   
+ 
+  .add-feed-container button:not([type="submit"]) {
+ 
+    position: absolute;
+ 
+    top: 20px;
+ 
+    right: 20px;
+ 
+    padding: 8px 15px;
+ 
+    background-color: #007bff; 
+ 
+    color: white;
+ 
+    border: none;
+ 
+    border-radius: 4px;
+ 
+    font-size: 14px;
+ 
+    cursor: pointer;
+ 
+    transition: background-color 0.3s ease;
+ 
+    z-index: 10; 
+ 
+  }
+   
+  .add-feed-container button:not([type="submit"]):hover {
+ 
+    background-color: #0056b3;
+ 
+  }
+ 

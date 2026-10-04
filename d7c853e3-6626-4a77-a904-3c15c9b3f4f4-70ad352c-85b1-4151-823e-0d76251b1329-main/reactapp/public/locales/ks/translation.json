@@ -1,0 +1,15 @@
+{
+    "feedName": "فیڈ ناو",
+    "type": "قسم",
+    "description": "تفصیل",
+    "unit": "یونٹ",
+    "pricePerUnit": "ہر یونٹ کی قیمت",
+    "addFeed": "فیڈ شامل کریں",
+    "updateFeed": "فیڈ اپ ڈیٹ کریں",
+    "updateHeading": "فیڈ اپ ڈیٹ صفحہ",
+    "back": "واپس",
+    "language": "زبان",
+    "isRequired": "ضروری ہے",
+    "mustBeNumber": "نمبر ہونا چاہیے",
+    "mustBePositive": "مثبت نمبر ہونا چاہیے"
+  }

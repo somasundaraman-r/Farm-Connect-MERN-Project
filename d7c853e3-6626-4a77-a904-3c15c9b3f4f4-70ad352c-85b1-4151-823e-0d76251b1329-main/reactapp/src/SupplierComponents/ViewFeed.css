@@ -1,0 +1,193 @@
+.view-feed-container {
+    padding: 20px 40px;
+    color: #333;
+}
+
+
+h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+
+.filter-section input[type='text'] {
+    width: 30%;
+    padding: 8px;
+    border: none;
+    border-bottom: 3px solid #28a745;
+    font-size: 16px;
+}
+
+.filter-section input[type='text']:focus {
+    outline: none;
+    border: 2px solid #218838;
+}
+
+
+.loader-section {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+
+.table-section table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table-section tr:nth-child(even) {
+    background-color: #0000000d;
+}
+
+.table-section th,
+.table-section td {
+    padding: 0px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table-section th {
+    padding: 5px 15px;
+}
+
+.table-section thead {
+    background-color: #28a745;
+    color: white;
+}
+
+
+.table-section tbody tr {
+    background-color: #fff;
+}
+
+
+.action-btn {
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.edit-btn {
+    background-color: #28a745;
+}
+
+.edit-btn:hover {
+    background-color: #218838;
+}
+.table-section{
+    margin: 2rem 0;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+
+.pagination-section {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.pagination-section button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 0 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.pagination-section button:hover:not(:disabled) {
+    background-color: #218838;
+}
+
+.pagination-section button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.pagination-section span {
+    vertical-align: middle;
+}
+
+@media (max-width: 992px) {
+    .view-feed-container {
+        padding: 20px;
+    }
+
+    .filter-section input[type='text'] {
+        width: 50%;
+    }
+
+    .table-section {
+        overflow-x: auto;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .filter-section input[type='text'] {
+        width: 100%;
+    }
+
+    .table-section thead {
+        display: none;
+    }
+
+    .table-section tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .table-section td {
+        display: block;
+        text-align: left;
+        padding: 10px;
+        position: relative;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .table-section td:before {
+
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .table-section td:last-child {
+        border-bottom: 0;
+    }
+
+    .action-btn {
+        width: calc(50% - 8px);
+    }
+
+    .pagination-section span {
+        display: block;
+        margin: 10px 0;
+    }
+}

@@ -1,0 +1,83 @@
+2025-09-04 07:07:49 error : Error adding user: E11000 duplicate key error collection: FarmConnect.users index: userName_1 dup key: { userName: "yash1329" }
+2025-09-04 07:08:46 error : Error adding user: E11000 duplicate key error collection: FarmConnect.users index: userName_1 dup key: { userName: "yash1329" }
+2025-09-04 07:15:33 error : Error during login: Internal Server Error
+2025-09-04 07:15:33 error : Error adding user: Internal Server Error
+2025-09-04 07:15:33 error : Database error occured
+2025-09-04 07:15:33 error : Database error occured
+2025-09-04 07:15:33 error : Database error occured
+2025-09-04 07:15:33 error : Error fetching livestock: Database error
+2025-09-04 07:15:33 error : Error fetching livestock by ID: Database error
+2025-09-04 07:15:33 error : Error adding livestock: Database error
+2025-09-04 07:15:33 error : Error deleting livestock: Database error
+2025-09-04 07:15:38 error : Error during login: Internal Server Error
+2025-09-04 07:15:38 error : Error adding user: Internal Server Error
+2025-09-04 07:15:38 error : Database error occured
+2025-09-04 07:15:38 error : Database error occured
+2025-09-04 07:15:38 error : Database error occured
+2025-09-04 07:15:38 error : Error fetching livestock: Database error
+2025-09-04 07:15:38 error : Error fetching livestock by ID: Database error
+2025-09-04 07:15:38 error : Error adding livestock: Database error
+2025-09-04 07:15:38 error : Error deleting livestock: Database error
+2025-09-04 10:37:23 error : Error during login: Internal Server Error
+2025-09-04 10:37:23 error : Error adding user: Internal Server Error
+2025-09-04 10:37:23 error : Database error occured
+2025-09-04 10:37:23 error : Database error occured
+2025-09-04 10:37:23 error : Database error occured
+2025-09-04 10:37:23 error : Error fetching livestock: Database error
+2025-09-04 10:37:23 error : Error fetching livestock by ID: Database error
+2025-09-04 10:37:23 error : Error adding livestock: Database error
+2025-09-04 10:37:23 error : Error deleting livestock: Database error
+2025-09-04 10:37:29 error : Error during login: Internal Server Error
+2025-09-04 10:37:29 error : Error adding user: Internal Server Error
+2025-09-04 10:37:29 error : Database error occured
+2025-09-04 10:37:29 error : Database error occured
+2025-09-04 10:37:29 error : Database error occured
+2025-09-04 10:37:29 error : Error fetching livestock: Database error
+2025-09-04 10:37:29 error : Error fetching livestock by ID: Database error
+2025-09-04 10:37:29 error : Error adding livestock: Database error
+2025-09-04 10:37:29 error : Error deleting livestock: Database error
+2025-09-04 10:46:23 error : Error during login: Internal Server Error
+2025-09-04 10:46:23 error : Error adding user: Internal Server Error
+2025-09-04 10:46:23 error : Database error occured
+2025-09-04 10:46:23 error : Database error occured
+2025-09-04 10:46:23 error : Database error occured
+2025-09-04 10:46:23 error : Error fetching livestock: Database error
+2025-09-04 10:46:23 error : Error fetching livestock by ID: Database error
+2025-09-04 10:46:23 error : Error adding livestock: Database error
+2025-09-04 10:46:23 error : Error deleting livestock: Database error
+2025-09-05 08:51:21 error : Error during login: Internal Server Error
+2025-09-05 08:51:21 error : Error adding user: Internal Server Error
+2025-09-05 08:51:21 error : Database error occured
+2025-09-05 08:51:21 error : Database error occured
+2025-09-05 08:51:21 error : Database error occured
+2025-09-05 08:51:21 error : Error fetching livestock: Database error
+2025-09-05 08:51:21 error : Error fetching livestock by ID: Database error
+2025-09-05 08:51:21 error : Error adding livestock: Database error
+2025-09-05 08:51:21 error : Error deleting livestock: Database error
+2025-09-05 08:51:27 error : Error during login: Internal Server Error
+2025-09-05 08:51:27 error : Error adding user: Internal Server Error
+2025-09-05 08:51:27 error : Database error occured
+2025-09-05 08:51:27 error : Database error occured
+2025-09-05 08:51:27 error : Database error occured
+2025-09-05 08:51:27 error : Error fetching livestock: Database error
+2025-09-05 08:51:27 error : Error fetching livestock by ID: Database error
+2025-09-05 08:51:27 error : Error adding livestock: Database error
+2025-09-05 08:51:27 error : Error deleting livestock: Database error
+2025-09-08 05:17:17 error : Error during login: Internal Server Error
+2025-09-08 05:17:17 error : Error adding user: Internal Server Error
+2025-09-08 05:17:17 error : Database error occured
+2025-09-08 05:17:17 error : Database error occured
+2025-09-08 05:17:17 error : Database error occured
+2025-09-08 05:17:17 error : Error fetching livestock: Database error
+2025-09-08 05:17:17 error : Error fetching livestock by ID: Database error
+2025-09-08 05:17:17 error : Error adding livestock: Database error
+2025-09-08 05:17:17 error : Error deleting livestock: Database error
+2025-09-08 05:17:22 error : Error during login: Internal Server Error
+2025-09-08 05:17:22 error : Error adding user: Internal Server Error
+2025-09-08 05:17:22 error : Database error occured
+2025-09-08 05:17:22 error : Database error occured
+2025-09-08 05:17:22 error : Database error occured
+2025-09-08 05:17:22 error : Error fetching livestock: Database error
+2025-09-08 05:17:22 error : Error fetching livestock by ID: Database error
+2025-09-08 05:17:22 error : Error adding livestock: Database error
+2025-09-08 05:17:22 error : Error deleting livestock: Database error

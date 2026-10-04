@@ -1,0 +1,15 @@
+{
+    "feedName": "ચારા નું નામ",
+    "type": "પ્રકાર",
+    "description": "વર્ણન",
+    "unit": "એકમ",
+    "pricePerUnit": "દર એકમ ભાવ",
+    "addFeed": "ચારો ઉમેરો",
+    "updateFeed": "ચારો સુધારો",
+    "updateHeading": "ચારો સુધારવા પાનું",
+    "back": "પાછળ",
+    "language": "ભાષા",
+    "isRequired": "જરૂરી છે",
+    "mustBeNumber": "અંક હોવો જોઈએ",
+    "mustBePositive": "સકારાત્મક અંક હોવો જોઈએ"
+  }  

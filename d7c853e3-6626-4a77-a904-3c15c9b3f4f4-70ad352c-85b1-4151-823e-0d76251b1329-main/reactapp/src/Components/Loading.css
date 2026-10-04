@@ -1,0 +1,46 @@
+.emoji-loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    margin-top: 50px;
+    color: #555;
+    font-size: 1.2em;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .emoji-loader-emoji {
+    font-size: 3em;
+    margin: 0 5px; 
+    display: inline-block; 
+    animation: pulse 1.5s infinite ease-in-out alternate; 
+  }
+  
+  .emoji-loader-emoji:nth-child(1) {
+    animation-delay: 0s;
+  }
+  .emoji-loader-emoji:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+  .emoji-loader-emoji:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+  
+  .emoji-loader-text {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    100% {
+      transform: scale(1.2);
+      opacity: 1;
+    }
+  }

@@ -1,0 +1,15 @@
+{
+    "feedName": "فيڊ جو نالو",
+    "type": "قسم",
+    "description": "وضاحت",
+    "unit": "يونٽ",
+    "pricePerUnit": "في يونٽ قيمت",
+    "addFeed": "فيڊ شامل ڪريو",
+    "updateFeed": "فيڊ تازه ڪريو",
+    "updateHeading": "فيڊ تازه صفحو",
+    "back": "واپس",
+    "language": "ٻولي",
+    "isRequired": "ضروري آهي",
+    "mustBeNumber": "نمبر هجڻ گهرجي",
+    "mustBePositive": "مثبت نمبر هجڻ گهرجي"
+  }  

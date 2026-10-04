@@ -1,0 +1,16 @@
+{
+    "feedName": "ಫೀಡ್ ಹೆಸರು",
+    "type": "ಪ್ರಕಾರ",
+    "description": "ವಿವರಣೆ",
+    "unit": "ಘಟಕ",
+    "pricePerUnit": "ಪ್ರತಿ ಘಟಕದ ಬೆಲೆ",
+    "addFeed": "ಫೀಡ್ ಸೇರಿಸಿ",
+    "updateFeed": "ಫೀಡ್ ನವೀಕರಿಸಿ",
+    "updateHeading": "ಫೀಡ್ ನವೀಕರಣ ಪುಟ",
+    "back": "ಹಿಂದೆ",
+    "language": "ಭಾಷೆ",
+    "isRequired": "ಅಗತ್ಯವಿದೆ",
+    "mustBeNumber": "ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು",
+    "mustBePositive": "ಧನಾತ್ಮಕ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು"
+  }
+ 

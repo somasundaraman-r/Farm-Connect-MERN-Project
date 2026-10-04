@@ -1,0 +1,25 @@
+node_modules/
+tests/
+.env
+
+#temporary
+
+# nodeapp/setupTests.js
+# reactapp/src/App.css
+# reactapp/src/Components/HomePage.jsx
+# reactapp/src/Components/Login.jsx
+# reactapp/src/Components/PrivateRoute.jsx
+# reactapp/src/Components/Signup.css
+# reactapp/src/Components/Signup.jsx
+# reactapp/src/OwnerComponents/AttachmentModal.jsx
+# reactapp/src/OwnerComponents/LivestockForm.css
+# reactapp/src/OwnerComponents/LivestockForm.jsx
+# reactapp/src/OwnerComponents/MyRequest.css
+# reactapp/src/OwnerComponents/OwnerNavbar.css
+# reactapp/src/OwnerComponents/OwnerViewFeed.jsx
+# reactapp/src/OwnerComponents/ViewLivestock.css
+# reactapp/src/OwnerComponents/ViewLivestock.jsx
+# reactapp/src/context/RequestContext.js
+# reactapp/src/SupplierComponents/ViewRequest.jsx
+# reactapp/src/SupplierComponents/AddFeed.jsx
+# .github/workflows/build.yml

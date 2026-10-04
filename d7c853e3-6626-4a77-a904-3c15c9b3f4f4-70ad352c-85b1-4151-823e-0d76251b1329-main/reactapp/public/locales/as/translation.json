@@ -1,0 +1,16 @@
+{
+    "feedName": "ফিডৰ নাম",
+    "type": "প্ৰকাৰ",
+    "description": "বিৱৰণ",
+    "unit": "একক",
+    "pricePerUnit": "প্ৰতি এককৰ মূল্য",
+    "addFeed": "ফিড যোগ কৰক",
+    "updateFeed": "ফিড আপডেট কৰক",
+    "updateHeading": "ফিড আপডেট পৃষ্ঠা",
+    "back": "ঘূৰি যাওক",
+    "language": "ভাষা",
+    "isRequired": "আৱশ্যক",
+    "mustBeNumber": "সংখ্যা হ'ব লাগিব",
+    "mustBePositive": "ধনাত্মক সংখ্যা হ'ব লাগিব"
+  }
+ 

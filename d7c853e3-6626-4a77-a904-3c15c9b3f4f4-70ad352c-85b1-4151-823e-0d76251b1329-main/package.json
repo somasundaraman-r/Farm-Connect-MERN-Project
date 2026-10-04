@@ -1,0 +1,27 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "https://sonar.server.examly.io/dashboard?id=iamneo-production_d7c853e3-6626-4a77-a904-3c15c9b3f4f4-70ad352c-85b1-4151-823e-0d76251b1329&amp;codeScope=overall",
+  "main": "index.js",
+  "dependencies": {
+    "babel-eslint": "^10.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "eslint-plugin-react": "^7.37.5"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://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@github.com/iamneo-production/d7c853e3-6626-4a77-a904-3c15c9b3f4f4-70ad352c-85b1-4151-823e-0d76251b1329.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iamneo-production/d7c853e3-6626-4a77-a904-3c15c9b3f4f4-70ad352c-85b1-4151-823e-0d76251b1329/issues"
+  },
+  "homepage": "https://github.com/iamneo-production/d7c853e3-6626-4a77-a904-3c15c9b3f4f4-70ad352c-85b1-4151-823e-0d76251b1329#readme"
+}

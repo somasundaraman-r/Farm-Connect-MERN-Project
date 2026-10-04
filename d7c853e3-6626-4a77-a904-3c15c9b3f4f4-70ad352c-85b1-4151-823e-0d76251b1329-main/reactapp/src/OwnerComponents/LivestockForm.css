@@ -1,0 +1,219 @@
+/* Global Box Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Page Background and Font */
+.livestock-form-page-unique {
+  background-color: #f9f9f9;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh; /* Ensures the background covers the full viewport height */
+  display: flex; /* Use flexbox to center content vertically */
+  align-items: center; /* Center items vertically */
+  justify-content: center; /* Center items horizontally */
+}
+
+/* Form Container */
+.livestock-form-container-unique {
+  max-width: 600px;
+  width: 100%; /* Ensure it takes full width on smaller screens */
+  margin: auto; /* Keeps it centered horizontally */
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.livestock-form-title-unique {
+  text-align: center;
+  font-size: 24px;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+/* Form Group */
+.form-group-unique {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.form-label-unique {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.required-star-unique {
+  color: red;
+  margin-left: 4px;
+}
+
+/* Inputs */
+.form-input-unique,
+.form-file-input-unique {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  /* Add focus style for accessibility */
+  transition: border-color 0.3s ease;
+}
+
+.form-input-unique:focus,
+.form-file-input-unique:focus {
+  outline: none;
+  border-color: #2e7d32;
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.2);
+}
+
+/* Error Message */
+.error-message-unique {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* File Name Display */
+.file-name-unique {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+  word-wrap: break-word; /* Ensures long file names wrap */
+}
+
+/* Image Preview */
+.image-preview-unique {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.preview-image-unique {
+  max-width: 100%;
+  height: auto; /* Maintain aspect ratio */
+  max-height: 200px; /* Limit height for previews */
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  object-fit: contain;
+  margin-bottom: 10px; /* Space between image and file name if both exist */
+}
+
+/* Submit Button */
+.submit-button-unique {
+  background-color: #2e7d32;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: block; /* Ensure it takes full width */
+  margin-top: 25px; /* Add some space above the button */
+}
+
+.submit-button-unique:hover {
+  background-color: #1b5e20;
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+.submit-button-unique:active {
+  background-color: #0f3d12;
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+/* Tablet and smaller desktops */
+@media (max-width: 768px) {
+  .livestock-form-page-unique {
+    padding: 30px 15px; /* Adjust page padding */
+  }
+
+  .livestock-form-container-unique {
+    padding: 25px;
+  }
+
+  .livestock-form-title-unique {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+
+  .form-label-unique {
+    font-size: 15px;
+    margin-bottom: 7px;
+  }
+
+  .form-input-unique,
+  .form-file-input-unique {
+    font-size: 15px;
+    padding: 9px;
+  }
+
+  .error-message-unique,
+  .file-name-unique {
+    font-size: 13px;
+  }
+
+  .submit-button-unique {
+    font-size: 15px;
+    padding: 11px 18px;
+    margin-top: 20px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  .livestock-form-page-unique {
+    padding: 20px 10px; /* Tighter page padding for very small screens */
+  }
+
+  .livestock-form-container-unique {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.08); /* Slightly less pronounced shadow */
+  }
+
+  .livestock-form-title-unique {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .form-group-unique {
+    margin-bottom: 15px;
+  }
+
+  .form-label-unique {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .form-input-unique,
+  .form-file-input-unique {
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 5px;
+  }
+
+  .error-message-unique,
+  .file-name-unique {
+    font-size: 12px;
+  }
+
+  .preview-image-unique {
+    max-height: 150px; /* Smaller max height for previews on mobile */
+  }
+
+  .submit-button-unique {
+    font-size: 14px;
+    padding: 10px 15px;
+    margin-top: 18px;
+  }
+}

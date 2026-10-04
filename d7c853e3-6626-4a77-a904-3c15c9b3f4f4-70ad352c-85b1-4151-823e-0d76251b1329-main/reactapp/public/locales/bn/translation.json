@@ -1,0 +1,16 @@
+{
+    "feedName": "ফিডের নাম",
+    "type": "ধরন",
+    "description": "বিবরণ",
+    "unit": "একক",
+    "pricePerUnit": "প্রতি এককের মূল্য",
+    "addFeed": "ফিড যোগ করুন",
+    "updateFeed": "ফিড আপডেট করুন",
+    "updateHeading": "ফিড আপডেট পৃষ্ঠা",
+    "back": "ফিরে যান",
+    "language": "ভাষা",
+    "isRequired": "প্রয়োজনীয়",
+    "mustBeNumber": "সংখ্যা হতে হবে",
+    "mustBePositive": "ইতিবাচক সংখ্যা হতে হবে"
+  }
+ 

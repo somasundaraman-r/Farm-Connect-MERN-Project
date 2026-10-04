@@ -1,0 +1,259 @@
+/* Container */
+.feeds-container {
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9f9f9;
+  }
+  
+  .feeds-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+    font-size: 24px;
+  }
+  
+  .feedMessage{
+    text-align: center;
+  }
+
+  /* Table */
+  .feeds-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .feeds-table thead tr {
+    background: linear-gradient(to right, #2f9e44, #51cf66);
+    color: white;
+  }
+  
+  .feeds-table th,
+  .feeds-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+  }
+  
+  .feeds-table th {
+    font-weight: 600;
+  }
+  
+  /* Request Button */
+  .request-btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+  
+  .request-btn:hover {
+    background-color: #388e3c;
+  }
+  
+  /* Modal Overlay */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* Modal Box */
+  .modal {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .modal h3 {
+    margin-bottom: 10px;
+    color: black;
+    font-size: 20px;
+  }
+  
+  .modal label {
+    display: block;
+    margin: 10px 0 4px;
+    font-weight: 500;
+    font-size: 15px;
+  }
+  
+  .modal input,
+  .modal select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+  }
+  
+  /* Modal Buttons */
+  .modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .confirm-btn,
+  .cancel-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .confirm-btn {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .confirm-btn:hover {
+    background-color: #388e3c;
+  }
+  
+  .cancel-btn {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .cancel-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .feeds-container h2 {
+      font-size: 20px;
+    }
+  
+    .feeds-table th,
+    .feeds-table td {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    .request-btn {
+      font-size: 14px;
+      padding: 5px 10px;
+    }
+  
+    .modal {
+      padding: 15px;
+    }
+  
+    .modal h3 {
+      font-size: 18px;
+    }
+  
+    .modal label {
+      font-size: 14px;
+    }
+  
+    .modal input,
+    .modal select {
+      font-size: 14px;
+      padding: 6px;
+    }
+  
+    .confirm-btn,
+    .cancel-btn {
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .feeds-container h2 {
+      font-size: 20px;
+    }
+  
+    .feeds-table {
+      display: block;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .feeds-table thead {
+      display: none;
+    }
+
+    .feeds-table tr {
+      display: block;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .feeds-table td {
+      display: block;
+      text-align: right;
+      padding-left: 50%;
+      position: relative;
+    }
+
+    .feeds-table td::before {
+      content: attr(data-label);
+      position: absolute;
+      left: 10px;
+      width: calc(50% - 20px);
+      text-align: left;
+      font-weight: 600;
+    }
+  
+    .feeds-table th,
+    .feeds-table td {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    .request-btn {
+      font-size: 14px;
+      padding: 5px 10px;
+    }
+  
+    .modal {
+      padding: 15px;
+    }
+  
+    .modal h3 {
+      font-size: 18px;
+    }
+  
+    .modal label {
+      font-size: 14px;
+    }
+  
+    .modal input,
+    .modal select {
+      font-size: 14px;
+      padding: 6px;
+    }
+  
+    .confirm-btn,
+    .cancel-btn {
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+  }

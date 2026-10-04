@@ -1,0 +1,15 @@
+{
+    "feedName": "फीडचे नाव",
+    "type": "प्रकार",
+    "description": "वर्णन",
+    "unit": "एकक",
+    "pricePerUnit": "प्रति एकक किंमत",
+    "addFeed": "फीड जोडा",
+    "updateFeed": "फीड अद्यतनित करा",
+    "updateHeading": "फीड अद्यतन पृष्ठ",
+    "back": "परत",
+    "language": "भाषा",
+    "isRequired": "आवश्यक आहे",
+    "mustBeNumber": "संख्या असावी",
+    "mustBePositive": "सकारात्मक संख्या असावी"
+  }

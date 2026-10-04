@@ -1,0 +1,342 @@
+/* ViewRequest.css */
+
+/* Main Container for View Requests */
+.view-request-container {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 60px); /* Adjust based on navbar height */
+}
+
+.view-request-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.view-request-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Search and Filter Section */
+.search-filter-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.search-input,
+.status-select {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 50%; /* Fixed width for inputs */
+  max-width: 100%; /* Ensure it doesn't overflow */
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+.status-select{
+  width: 30%;
+}
+.search-input:focus,
+.status-select:focus {
+  border-color: #2f9e44; /* Green focus border */
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(47, 158, 68, 0.2);
+}
+
+/* Table Container for Responsiveness */
+.table-container {
+  overflow-x: auto; /* Allows horizontal scrolling on small screens */
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Request Table */
+.request-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  min-width: 700px; /* Ensure table doesn't get too squished */
+}
+
+.request-table thead tr {
+  background: linear-gradient(to right, #2f9e44, #51cf66); /* Green gradient header */
+  color: white;
+}
+
+.request-table th,
+.request-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee; /* Lighter border for rows */
+  font-size: 16px;
+}
+
+.request-table th {
+  font-weight: 600;
+  white-space: nowrap; /* Prevent header text from wrapping */
+}
+
+/* Specific Cell Styling */
+.table-body .table-row:last-child td {
+  border-bottom: none; /* No border for the last row */
+}
+
+.feed-name-cell {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Action Buttons in Table */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap; /* Allow buttons to wrap if space is tight */
+}
+
+.approve-button,
+.reject-button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.approve-button {
+  background-color: #4CAF50; /* Green */
+  color: white;
+}
+
+.approve-button:hover {
+  background-color: #45a049; /* Darker green */
+  transform: translateY(-1px);
+}
+
+.reject-button {
+  background-color: #f44336; /* Red */
+  color: white;
+}
+
+.reject-button:hover {
+  background-color: #e53935; /* Darker red */
+  transform: translateY(-1px);
+}
+
+/* Empty State / Loading / Error Messages */
+.request-table td[colSpan="8"] {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+  font-style: italic;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+/* Pagination */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+.pagination-button {
+  background-color: #2f9e44;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background-color: #26873a;
+  transform: translateY(-1px);
+}
+
+.pagination-button:disabled {
+  background-color: #a5d8ad; /* Lighter green for disabled */
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.pagination-info {
+  font-size: 17px;
+  color: #555;
+  font-weight: 500;
+}
+
+
+/* Confirm Dialog (reusing/adapting your modal styles) */
+.confirm-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.confirm-dialog-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.confirm-dialog-title {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.confirm-dialog-message {
+  margin-bottom: 25px;
+  color: #555;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.confirm-dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.confirm-cancel-button,
+.confirm-ok-button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.confirm-cancel-button {
+  background-color: #ccc;
+  color: #333;
+}
+
+.confirm-cancel-button:hover {
+  background-color: #bbb;
+  transform: translateY(-1px);
+}
+
+.confirm-ok-button {
+  background-color: #2f9e44; /* Green */
+  color: white;
+}
+
+.confirm-ok-button:hover {
+  background-color: #26873a; /* Darker green */
+  transform: translateY(-1px);
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .view-request-content {
+    padding: 20px;
+  }
+
+  .view-request-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .search-filter-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .search-input,
+  .status-select {
+    width: 100%; /* Full width on small screens */
+  }
+
+  .request-table th,
+  .request-table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .approve-button,
+  .reject-button {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+
+  .pagination-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pagination-button {
+    width: 100%;
+    max-width: 250px; /* Limit button width */
+  }
+}
+
+@media (max-width: 480px) {
+  .view-request-content {
+    border-radius: 0; /* No border-radius on very small screens for edge-to-edge look */
+    box-shadow: none;
+  }
+
+  .view-request-title {
+    font-size: 22px;
+  }
+
+  .confirm-dialog-box {
+    padding: 20px;
+  }
+
+  .confirm-dialog-title {
+    font-size: 20px;
+  }
+
+  .confirm-dialog-message {
+    font-size: 15px;
+  }
+
+  .confirm-dialog-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .confirm-cancel-button,
+  .confirm-ok-button {
+    width: 100%;
+  }
+}

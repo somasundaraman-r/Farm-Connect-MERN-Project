@@ -1,0 +1,204 @@
+/* Title */
+.livestocks-title {
+    text-align: center;
+    color: #333;
+    margin: 20px 0;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  /* Search Section */
+  .livestock-search-section {
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    width: 93%;
+    margin-left: auto;
+    margin-right: auto;
+    flex-wrap: wrap;
+  }
+  
+  .livestock-search-input {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 250px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .livestock-search-input::placeholder {
+    color: #999;
+  }
+  
+  /* Table Section */
+  .livestock-table-section {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+  
+  .livestock-table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .livestock-table th,
+  .livestock-table td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 15px;
+  }
+  
+  .livestock-table thead {
+    background-color: #4CAF50;
+    color: white;
+  }
+  
+  .livestock-table th {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+  }
+  
+  .livestock-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .livestock-table tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Action Buttons */
+  .livestock-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .livestock-edit-button,
+  .livestock-delete-button,
+  .livestock-view-attachment-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+  }
+  
+  .livestock-edit-button {
+    background-color: #ffc107;
+    color: white;
+  }
+  
+  .livestock-edit-button:hover {
+    background-color: #e0a800;
+  }
+  
+  .livestock-delete-button {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .livestock-delete-button:hover {
+    background-color: #c82333;
+  }
+  
+  .livestock-view-attachment-button {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .livestock-view-attachment-button:hover {
+    background-color: #218838;
+  }
+  
+  /* Pagination */
+  .livestock-pagination-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px auto 40px auto;
+    flex-wrap: wrap;
+  }
+  
+  .livestock-pagination-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .livestock-pagination-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+  
+  .livestock-pagination-button:hover:not(:disabled) {
+    background-color: #45a049;
+  }
+  
+  .livestock-pagination-text {
+    font-size: 16px;
+    color: #555;
+    font-weight: bold;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .livestocks-title {
+      font-size: 22px;
+    }
+  
+    .livestock-search-section {
+      justify-content: center;
+      padding: 0 10px;
+    }
+  
+    .livestock-search-input {
+      width: 100%;
+      max-width: 300px;
+      margin-bottom: 10px;
+    }
+  
+    .livestock-table th,
+    .livestock-table td {
+      font-size: 13px;
+      padding: 10px;
+    }
+  
+    .livestock-actions {
+      flex-direction: column;
+      gap: 6px;
+    }
+  
+    .livestock-edit-button,
+    .livestock-delete-button,
+    .livestock-view-attachment-button {
+      font-size: 13px;
+      padding: 6px 10px;
+    }
+  
+    .livestock-pagination-button {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+  
+    .livestock-pagination-text {
+      font-size: 14px;
+    }
+  }

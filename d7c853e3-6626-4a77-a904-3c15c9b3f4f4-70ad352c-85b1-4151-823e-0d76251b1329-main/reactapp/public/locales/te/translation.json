@@ -1,0 +1,15 @@
+{
+    "feedName": "ఫీడ్ పేరు",
+    "type": "రకం",
+    "description": "వివరణ",
+    "unit": "యూనిట్",
+    "pricePerUnit": "ప్రతి యూనిట్ ధర",
+    "addFeed": "ఫీడ్ జోడించండి",
+    "updateFeed": "ఫీడ్ నవీకరించండి",
+    "updateHeading": "ఫీడ్ నవీకరణ పేజీ",
+    "back": "వెనక్కు",
+    "language": "భాష",
+    "isRequired": "అవసరం",
+    "mustBeNumber": "సంఖ్యగా ఉండాలి",
+    "mustBePositive": "ధనాత్మక సంఖ్యగా ఉండాలి"
+  }

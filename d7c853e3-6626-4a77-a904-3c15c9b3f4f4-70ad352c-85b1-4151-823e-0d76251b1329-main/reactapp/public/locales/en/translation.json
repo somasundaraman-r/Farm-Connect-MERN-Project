@@ -1,0 +1,16 @@
+{
+    "feedName": "Feed Name",
+    "type": "Type",
+    "description": "Description",
+    "unit": "Unit",
+    "pricePerUnit": "Price Per Unit",
+    "addFeed": "Add Feed",
+    "updateFeed": "Update Feed",
+    "updateHeading": "Update Feed",
+    "back": "Back",
+    "language": "Language",
+    "isRequired": "is required",
+    "mustBeNumber": "must be a number",
+    "mustBePositive": "must be a positive number"
+  }
+ 

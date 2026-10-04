@@ -1,0 +1,15 @@
+{
+    "feedName": "ഫീഡിന്റെ പേര്",
+    "type": "തരം",
+    "description": "വിവരണം",
+    "unit": "യൂണിറ്റ്",
+    "pricePerUnit": "യൂണിറ്റിന് വില",
+    "addFeed": "ഫീഡ് ചേർക്കുക",
+    "updateFeed": "ഫീഡ് അപ്‌ഡേറ്റ് ചെയ്യുക",
+    "updateHeading": "ഫീഡ് അപ്‌ഡേറ്റ് പേജ്",
+    "back": "തിരികെ",
+    "language": "ഭാഷ",
+    "isRequired": "ആവശ്യമാണ്",
+    "mustBeNumber": "നമ്പറായിരിക്കണം",
+    "mustBePositive": "ധനാത്മക സംഖ്യയായിരിക്കണം"
+  }

@@ -1,0 +1,15 @@
+{
+    "feedName": "چارے کا نام",
+    "type": "قسم",
+    "description": "تفصیل",
+    "unit": "اکائی",
+    "pricePerUnit": "فی اکائی قیمت",
+    "addFeed": "چارہ شامل کریں",
+    "updateFeed": "چارہ اپ ڈیٹ کریں",
+    "updateHeading": "چارہ اپ ڈیٹ صفحہ",
+    "back": "واپس",
+    "language": "زبان",
+    "isRequired": "ضروری ہے",
+    "mustBeNumber": "نمبر ہونا چاہیے",
+    "mustBePositive": "مثبت نمبر ہونا چاہیے"
+  }  

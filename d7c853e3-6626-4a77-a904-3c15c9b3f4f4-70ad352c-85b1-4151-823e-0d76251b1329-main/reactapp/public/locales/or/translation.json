@@ -1,0 +1,15 @@
+{
+    "feedName": "ଖାଦ୍ୟର ନାମ",
+    "type": "ପ୍ରକାର",
+    "description": "ବିବରଣୀ",
+    "unit": "ଏକକ",
+    "pricePerUnit": "ପ୍ରତି ଏକକ ଦର",
+    "addFeed": "ଖାଦ୍ୟ ଯୋଗ କରନ୍ତୁ",
+    "updateFeed": "ଖାଦ୍ୟ ଅଦ୍ୟତନ କରନ୍ତୁ",
+    "updateHeading": "ଖାଦ୍ୟ ଅଦ୍ୟତନ ପୃଷ୍ଠା",
+    "back": "ପଛକୁ",
+    "language": "ଭାଷା",
+    "isRequired": "ଆବଶ୍ୟକ",
+    "mustBeNumber": "ସଂଖ୍ୟା ହେବା ଦରକାର",
+    "mustBePositive": "ଧନାତ୍ମକ ସଂଖ୍ୟା ହେବା ଦରକାର"
+  }
