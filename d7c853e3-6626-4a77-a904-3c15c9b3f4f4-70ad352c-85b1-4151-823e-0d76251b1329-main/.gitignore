@@ -23,3 +23,7 @@ tests/
 # reactapp/src/SupplierComponents/ViewRequest.jsx
 # reactapp/src/SupplierComponents/AddFeed.jsx
 # .github/workflows/build.yml
+
+# Runtime logs
+nodeapp/logs/
+*.log
